@@ -1229,6 +1229,25 @@ SileoDepiction: https://invalidunit.github.io/sileodepiction/com.nan.bindfs/js.j
 Icon: https://invalidunit.github.io/sileodepiction/com.nan.bindfs/image.png
 
 Package: com.nan.bindfs
+Architecture: iphoneos-arm64
+Version: 0.8.2
+Section: System
+Maintainer: 无尽伤痛都锁进黑夜 & Grok & Tsangbaby & zhaonan
+Depends: firmware (>> 14.0), preferenceloader
+Conflicts: mobilesubstrate (= 999)
+Filename: ./debs/iphoneos-arm64/com.nan.bindfs_0.8.2_iphoneos-arm64_20261230-1559_5cae648ebaf759479400657188eec1a1cbc3c6439d770ae8f0cd9972be82fe6b.deb
+Size: 79720
+MD5sum: 8c24716e46bfe45ab6f7b03dac3a4359
+SHA1: f7db034048630ce659ff8a4a3fcee3e1b337d17f
+SHA256: 5cae648ebaf759479400657188eec1a1cbc3c6439d770ae8f0cd9972be82fe6b
+SHA512: 73246aec3db4f17241ee6e539e43b6e5b751bdb39ab88335e98bb31c9e1414d806ac7769887534fc5988b146b37e814e30adf1ab392feb2e9ba2a23bf2ac68e3
+Description: bindfs 挂载工具
+Name: mount_bindfs
+Author: 无尽伤痛都锁进黑夜 & Grok & Tsangbaby & zhaonan
+SileoDepiction: https://invalidunit.github.io/sileodepiction/com.nan.bindfs/js.json
+Icon: https://invalidunit.github.io/sileodepiction/com.nan.bindfs/image.png
+
+Package: com.nan.bindfs
 Architecture: iphoneos-arm64e
 Version: 0.3.6
 Section: Terminal_Support
@@ -1602,6 +1621,25 @@ MD5sum: b994809cc70bfed40822e0442ecaa229
 SHA1: 5163f99f5f62415a98808588e253b13ee980efc5
 SHA256: bc21137bbc913e91ab0bbfe69658e035249f780984d84480a8c369809d1856bd
 SHA512: dd3d89ee6432947bcb6818076577351dc567f34ecae83611a00bc5ab644479bbd735efb6762de2a001fb6ca4d9baec00d13d99c120489b7510efa5437f2f6985
+Description: bindfs 挂载工具
+Name: mount_bindfs
+Author: 无尽伤痛都锁进黑夜 & Grok & Tsangbaby & zhaonan
+SileoDepiction: https://invalidunit.github.io/sileodepiction/com.nan.bindfs/js.json
+Icon: https://invalidunit.github.io/sileodepiction/com.nan.bindfs/image.png
+
+Package: com.nan.bindfs
+Architecture: iphoneos-arm64e
+Version: 0.8.2
+Section: System
+Maintainer: 无尽伤痛都锁进黑夜 & Grok & Tsangbaby & zhaonan
+Depends: firmware (>> 14.0), preferenceloader
+Conflicts: mobilesubstrate (= 999)
+Filename: ./debs/iphoneos-arm64e/com.nan.bindfs_0.8.2_iphoneos-arm64e_20261230-1559_5c5f5feb40d04f7bd04d2ad4d32c48744cc48a30d2273a96e37ed8a82c7ab589.deb
+Size: 75244
+MD5sum: ba983d49c8b7ca138566b584b090a5aa
+SHA1: 6598ede7304020ba840c9470df1966d6fc92a14f
+SHA256: 5c5f5feb40d04f7bd04d2ad4d32c48744cc48a30d2273a96e37ed8a82c7ab589
+SHA512: ee089beb65cc2d87dc81c9c50d845d6392d2f5e3cbc047dcd340b87c73d0cb399fb0d063a14819344dda2a5f63e971da5d36d1ad6a4a03ef8150716e7e59f191
 Description: bindfs 挂载工具
 Name: mount_bindfs
 Author: 无尽伤痛都锁进黑夜 & Grok & Tsangbaby & zhaonan
